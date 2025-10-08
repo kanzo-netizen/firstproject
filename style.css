@@ -1,0 +1,115 @@
+/* Home page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* 105. Consistent sizing */
+}
+
+/* 78. Global font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* 79. Color palette (commented) */
+/*
+Primary: #4A90E2
+Secondary: #357ABD
+Accent: #e6f0ff
+Light: #ffffff
+Dark: #333333
+*/
+
+/* ===============================
+   LAYOUT STRUCTURE
+================================= */
+
+/* 80–81. Container for centering content */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.container .logo
+{
+   margin-right: auto;
+
+    margin-left: auto;
+
+    justify-content: center;
+    align-items: center;
+
+}
+/* ===============================
+   HEADER & NAVIGATION
+================================= */
+
+/* 82. Header styling */
+.header {
+  background-color: #ffffff;
+  padding: 20px 0; /* 85. Consistent padding */
+  border-bottom: 1px solid #ddd;
+}
+
+/* 83. Inline navigation links */
+.header nav a {
+  display: inline-block;
+  margin: 0 15px;
+  text-decoration: none;
+  color: #4A90E2;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* 84. Hover styles */
+.header nav a:hover {
+  color: #357ABD;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+
+/* 86. Hero section */
+.hero {
+  background: linear-gradient(to right, #4A90E2, #50E3C2); /* 87. Background */
+  color: white;
+  padding: 100px 20px;
+  display: flex; /* 88. Center content */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 89. Hero text sizes */
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  max-width: 600px;
+}
+
+/* ===============================
+   FEATURE BOXES
+================================= */
+
+/* 90. Feature box */
+.feature-box {
+  display: inline-block; /* 91. Layout */
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px; /* 92. Rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* 92. Shadow */
+  text-align: center;
+}
+
+
+
+
+
